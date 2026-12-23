@@ -77,3 +77,6 @@ DerivedDataCache/*
 Plugins/FMODStudio/
 Plugins/FMODStudioNiagara/
 Plugins/FMODStudioOpenXR/
+
+#THE FUCKING PROJECT OPENER FILE
+*.uproject

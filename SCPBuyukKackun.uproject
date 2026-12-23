@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "{DF3AC42D-423A-A1B0-F10F-109CB4E6C2EF}",
+	"EngineAssociation": "5.8",
 	"Category": "",
 	"Description": "",
 	"Plugins": [
@@ -39,7 +39,7 @@
 		},
 		{
 			"Name": "GlobalSearchPro",
-			"Enabled": true
+			"Enabled": false
 		},
 		{
 			"Name": "MetaHumanBodyTracker",
@@ -60,7 +60,7 @@
 		},
 		{
 			"Name": "ProjectCleaner",
-			"Enabled": true,
+			"Enabled": false,
 			"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/product/4d7f5dc837fc4b009bb91e678adf9fd0"
 		},
 		{
